@@ -9,6 +9,7 @@ import {
 } from "@kinde/infrastructure";
 import React from "react";
 import { getStyles } from "./styles/styles";
+import { PasswordAutofill } from "./components/passwordAutofill";
 interface RootProps extends KindePageEvent {
   children: React.ReactNode;
 }
@@ -37,6 +38,7 @@ export const Root = ({
 
       <body>
         <div data-kinde-root="true">{children}</div>
+        <PasswordAutofill context={context} request={request} />
       </body>
     </html>
   );

@@ -9,7 +9,7 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "@kinde/infrastructure": "^0.2.2",
+    "@kinde/infrastructure": "^0.12.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
